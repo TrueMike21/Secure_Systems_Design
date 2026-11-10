@@ -2,7 +2,7 @@
 **Cours :** CEG 4799 A00 / CSI 4539 A00 (Automne 2026)  
 **Équipe :**
 - **Membre A :** Michel Ulrich Kouomou Tchuenteu
-- **Membre B :** Binta Chériff Bah
+- **Membre B :** Binta Cherif Bah
 
 ---
 
