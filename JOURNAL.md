@@ -10,7 +10,7 @@
 
 Conformément aux exigences du laboratoire 3, les rôles de **Conception/Contrats** et de **Preuve/Validation** ont été inversés par rapport au laboratoire 2 et alternés entre les séances afin que chaque membre écrive au moins un contrat et diagnostique au moins un échec de preuve :
 
-| Période / Séance | Membre A (Michel Ulrich Kouomou Tchuenteu) | Membre B (<Nom_Coequipier>) | Exigences & Essais couverts |
+| Période / Séance | Membre A (Michel Ulrich Kouomou Tchuenteu) | Membre B (Binta Cherif Bah) | Exigences & Essais couverts |
 | :--- | :--- | :--- | :--- |
 | **Rappel — Fin Lab 2** | Validation dynamique & harnais d'essai | Conception Ada & contrôles de contrainte | Base du corpus d'essai |
 | **Séance 1 (3 nov. 2026)** | **Conception & Contrats initiaux :** Création de `prj.gpr`, désignation `SPARK_Mode => On`, écriture des sous-types contraints (`Buffer_Index`, `Buffer_Length`, `Safe_Buffer`) et des contrats de flux (`Global`, `Depends`). | **Analyse de flux & Harnais :** Exécution de `gnatprove --mode=flow`, diagnostic et correction des avertissements d'initialisation sur `Sanitized`, amorçage du jeu d'essai commun. | E1, E2, début E3, E6 (Essai T1) |
@@ -61,8 +61,8 @@ Conformément aux exigences du laboratoire 3, les rôles de **Conception/Contrat
 
 * **Historique des commits principaux :**
   * `<hash_commit_1>` — *Michel Ulrich Kouomou Tchuenteu* : Mise en place de `prj.gpr`, spécification initiale `validator.ads` (`SPARK_Mode`, sous-types, `Global`/`Depends`).
-  * `<hash_commit_2>` — *<Nom_Coequipier>* : Implémentation de `validator.adb`, correction de l'analyse de flux (`--mode=flow` propre) et création de `test_harness.adb`.
-  * `<hash_commit_3>` — *<Nom_Coequipier>* : Ajout du `Static_Predicate` (`Admissible_Char`), des contrats `Pre`/`Post` (E3, E7) et diagnostic de la spécification incomplète (T3).
+  * `<hash_commit_2>` — *Binta Cherif Bah* : Implémentation de `validator.adb`, correction de l'analyse de flux (`--mode=flow` propre) et création de `test_harness.adb`.
+  * `<hash_commit_3>` — *Binta Cherif Bah* : Ajout du `Static_Predicate` (`Admissible_Char`), des contrats `Pre`/`Post` (E3, E7) et diagnostic de la spécification incomplète (T3).
   * `<hash_commit_4>` — *Michel Ulrich Kouomou Tchuenteu* : Ajout du `pragma Loop_Invariant`, preuve à 100 % (`--mode=prove`), diagnostic de l'invariant manquant (T3) et référence C (`vuln_validator.c`) pour L3-A.
 * **Validateur légué pour le Laboratoire 5 :**
   * Le paquet prouvé (`validator.ads`, `validator.adb`) et son fichier projet (`prj.gpr`) sont archivés et prêts à être importés comme composante de validation d'entrée du moniteur de sécurité au projet final.
