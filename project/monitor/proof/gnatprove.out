@@ -1,0 +1,94 @@
+Summary of SPARK analysis
+=========================
+
+---------------------------------------------------------------------------------------------------------------------------------
+SPARK Analysis results        Total        Flow   CodePeer                                         Provers   Justified   Unproved
+---------------------------------------------------------------------------------------------------------------------------------
+Data Dependencies                14          14          .                                               .           .          .
+Flow Dependencies                 1           1          .                                               .           .          .
+Initialization                   23          23          .                                               .           .          .
+Non-Aliasing                      .           .          .                                               .           .          .
+Run-time Checks                  54           .          .                                       54 (CVC4)           .          .
+Assertions                        7           .          .                                        7 (CVC4)           .          .
+Functional Contracts             66           .          .    66 (CVC4 90%, Trivial 6%, Z3 3%, altergo 0%)           .          .
+LSP Verification                  .           .          .                                               .           .          .
+Termination                       .           .          .                                               .           .          .
+Concurrency                       .           .          .                                               .           .          .
+---------------------------------------------------------------------------------------------------------------------------------
+Total                           165    38 (23%)          .                                       127 (77%)           .          .
+
+
+max steps used for successful proof: 11596
+
+Analyzed 9 units
+in unit audit, 13 subprograms and packages out of 13 analyzed
+  Audit at audit.ads:8 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Ajouter at audit.ads:68 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (11 checks)
+  Audit.Coherent at audit.ads:54 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Audit.Element at audit.ads:49 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Extraire at audit.ads:90 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Audit.Extraites at audit.ads:46 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Journal at audit.ads:41 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Numerotee at audit.ads:36 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Perdues at audit.ads:45 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Place at audit.ads:117 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Audit.Taille at audit.ads:43 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Total at audit.ads:44 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Audit.Vider at audit.ads:61 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+in unit commandes, 8 subprograms and packages out of 8 analyzed
+  Commandes at commandes.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Commandes.Chercher_Commande at commandes.ads:54 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Commandes.Chercher_Option at commandes.ads:62 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (8 checks)
+  Commandes.Commence at commandes.ads:39 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+  Commandes.Nom at commandes.ads:14 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Commandes.Option_Permise at commandes.ads:30 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Commandes.Suivie_De at commandes.ads:47 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (5 checks)
+  Commandes.Texte at commandes.ads:22 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+in unit debit, 7 subprograms and packages out of 7 analyzed
+  Debit at debit.ads:7 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Debit.Attendu at debit.ads:26 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Debit.Coherent at debit.ads:20 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Debit.Demander at debit.ads:38 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Debit.Echeance at debit.ads:18 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Debit.Initialiser at debit.ads:31 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Debit.Limiteur at debit.ads:15 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit harnais, 0 subprograms and packages out of 1 analyzed
+  Harnais at harnais.adb:10 skipped; SPARK_Mode => Off
+in unit moniteur_cli, 0 subprograms and packages out of 1 analyzed
+  Moniteur_CLI at moniteur_cli.adb:14 skipped; SPARK_Mode => Off
+in unit moniteur_noyau, 15 subprograms and packages out of 15 analyzed
+  Moniteur_Noyau at moniteur_noyau.ads:11 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Derniere at moniteur_noyau.ads:137 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Moniteur_Noyau.Droit at moniteur_noyau.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Droit_Initial at moniteur_noyau.ads:26 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Droits_De at moniteur_noyau.ads:135 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Entree_Valide at moniteur_noyau.ads:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Moniteur_Noyau.Evaluer at moniteur_noyau.adb:17 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (19 checks)
+  Moniteur_Noyau.Extraire_Audit at moniteur_noyau.ads:125 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (3 checks)
+  Moniteur_Noyau.Initialise at moniteur_noyau.ads:20 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Initialiser at moniteur_noyau.ads:38 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Moniteur_Noyau.Journal_De at moniteur_noyau.ads:23 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Limiteur_De at moniteur_noyau.ads:24 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Moniteur_Noyau.Moniteur at moniteur_noyau.ads:17 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Moniteur_Noyau.Restreindre at moniteur_noyau.ads:111 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Moniteur_Noyau.Traiter at moniteur_noyau.ads:49 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (23 checks)
+in unit politique, 11 subprograms and packages out of 11 analyzed
+  Politique at politique.ads:3 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Adresse at politique.ads:8 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Dans_Politique at politique.ads:72 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Decider at politique.ads:79 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Politique.Entrant_Permis at politique.ads:57 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+  Politique.Reseau_Externe at politique.ads:35 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Politique.Reseau_Interne at politique.ads:38 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (2 checks)
+  Politique.Retour_Permis at politique.ads:53 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Sortant_Permis at politique.ads:65 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Source_Coherente at politique.ads:42 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Politique.Traverse at politique.ads:47 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+in unit types_communs, 2 subprograms and packages out of 2 analyzed
+  Types_Communs at types_communs.ads:2 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Types_Communs.Suivant at types_communs.ads:19 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+in unit validator, 4 subprograms and packages out of 4 analyzed
+  Validator at validator.ads:1 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validator.Admissible_Charpredicate at validator.ads:12 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validator.Is_Valid_Char at validator.ads:17 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+  Validator.Validate_Input at validator.ads:21 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (16 checks)

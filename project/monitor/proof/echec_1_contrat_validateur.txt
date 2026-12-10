@@ -1,0 +1,17 @@
+Phase 1 of 2: generation of Global contracts ...
+Phase 2 of 2: flow analysis and proof ...
+
+audit.ads:72:44: warning: attribute Update is an obsolescent feature [-gnatwj]
+   72 |       and then Element (J, Taille (J)) = E'Update (Numero => Total (J))
+      |                                          ~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+  use a delta aggregate instead [-gnatwj]
+
+commandes.ads:41:23: warning: index for "Ligne" may assume lower bound of 1 [-gnatww]
+   41 |      and then Ligne (1 .. Nom (C)'Length) = Nom (C)
+      |                      ^ here
+  suggested replacement: "Ligne'First" [-gnatww]
+
+moniteur_noyau.adb:41:23: medium: postcondition might fail, cannot prove not Entree_Valide (Requete)
+   41 |                 then not Entree_Valide (Requete))
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~
+Summary logged in /home/seed/Lab4-5/project/monitor/obj/gnatprove/gnatprove.out

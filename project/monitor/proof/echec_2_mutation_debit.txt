@@ -1,0 +1,31 @@
+=== X1 le validateur refuse tout (validator.adb)
+41c41
+<       Is_Valid := True;
+---
+>       Is_Valid := False; Out_Len := 0; Sanitized := (others => ASCII.NUL);
+validator.ads:42:11: medium: postcondition might fail, cannot prove Raw_Input'Length not in 1 .. Max_Length or else (for some I in Raw_Input'Range => not Is_Valid_Char (Raw_Input (I)))
+DETECTEE
+=== X2 autorisation par defaut (politique.adb)
+MUTATION NON APPLIQUEE
+=== X3 perte non comptee (audit.adb)
+22d21
+<          J.Nb_Perdues       := Suivant (J.Nb_Perdues);
+audit.ads:73:08: medium: postcondition might fail, cannot prove Coherent (J)
+DETECTEE
+=== X4 onze requetes par seconde (debit.ads)
+28c28
+<       elsif Echeance (L, C, 0) > T then Depasse
+---
+>       elsif Echeance (L, C, 1) > T then Depasse
+NON DETECTEE
+Phase 1 of 2: generation of Global contracts ...
+Phase 2 of 2: flow analysis and proof ...
+Summary logged in /tmp/tmp.4tN8wUMEt5/obj/gnatprove/gnatprove.out
+=== X5 role non verifie (moniteur_noyau.adb)
+84c84
+<       elsif not Droits (Qui, C) then
+---
+>       elsif False then
+moniteur_noyau.adb:39:23: medium: postcondition might fail, cannot prove Droits (Qui, C)
+DETECTEE
+Mutations non detectees : 2

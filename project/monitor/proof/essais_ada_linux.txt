@@ -1,0 +1,45 @@
+OK    D01 telnet vers .5 | AUTORISE P5_ENTRANT
+OK    D02 telnet vers .6 | REFUSE P1_DEFAUT
+OK    D03 port 80 vers .5 | REFUSE P1_DEFAUT
+OK    D04 UDP 23 vers .5 | REFUSE P1_DEFAUT
+OK    D05 ping entrant | REFUSE P1_DEFAUT
+OK    D06 ping sortant | AUTORISE P6_SORTANT
+OK    D07 telnet sortant | AUTORISE P6_SORTANT
+OK    D08 web sortant | REFUSE P1_DEFAUT
+OK    D09 retour etabli | AUTORISE P4_RETOUR
+OK    D10 paquet invalide | REFUSE P3_INVALIDE
+OK    D11 source usurpee | REFUSE P2_USURPATION
+OK    D12 usurpation etablie | REFUSE P2_USURPATION
+OK    I01 non initialise
+OK    I02 initialise
+OK    V01 256 octets | REFUS_COMMANDE
+OK    V02 257 octets | REFUS_ENTREE_INVALIDE
+OK    V03 vide | REFUS_ENTREE_INVALIDE
+OK    V04 injection | REFUS_ENTREE_INVALIDE
+OK    C01 read | AUTORISEE
+OK    C02 read -v | AUTORISEE
+OK    C03 option d'une autre commande | REFUS_OPTION
+OK    C04 deux espaces | REFUS_OPTION
+OK    C05 espace final | REFUS_OPTION
+OK    C06 espace initial | REFUS_COMMANDE
+OK    C07 prefixe | REFUS_COMMANDE
+OK    C08 majuscules | REFUS_COMMANDE
+OK    C09 deux options | REFUS_OPTION
+OK    A01 restart lecteur | REFUS_ROLE
+OK    A02 restart operateur | AUTORISEE
+OK    A03 config operateur | REFUS_ROLE
+OK    A04 config administrateur | AUTORISEE
+OK    N01 reseau interdit | REFUS_RESEAU
+OK    P01 droit retire dans A | REFUS_ROLE
+OK    P02 B inchange | AUTORISEE
+OK    T01 dix requetes | AUTORISEE
+OK    T02 onzieme | REFUS_DEBIT
+OK    T03 autre client | AUTORISEE
+OK    T04 999 ms apres la premiere | REFUS_DEBIT
+OK    T05 1000 ms apres la premiere | AUTORISEE
+OK    T06 horloge qui recule | REFUS_HORLOGE
+OK    Q01 file pleine
+OK    Q02 pertes comptees
+OK    Q03 plus ancienne = 45 |  45
+OK    Q04 extraction comptee
+Essais : 44  Echecs : 0

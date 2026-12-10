@@ -1,0 +1,41 @@
+Phase 1 of 2: generation of Global contracts ...
+Phase 2 of 2: analysis of data and information flow ...
+audit.ads:61:21: info: initialization of "J" proved
+audit.ads:63:06: info: data dependencies proved
+audit.ads:70:06: info: data dependencies proved
+audit.ads:90:44: info: initialization of "E" proved
+audit.ads:92:06: info: data dependencies proved
+commandes.ads:54:52: info: initialization of "C" proved
+commandes.ads:56:06: info: data dependencies proved
+commandes.ads:65:07: info: initialization of "O" proved
+commandes.ads:66:07: info: initialization of "Trouvee" proved
+commandes.ads:68:06: info: data dependencies proved
+moniteur_noyau.adb:22:07: info: initialization of "C" proved
+moniteur_noyau.adb:23:07: info: initialization of "Regle" proved
+moniteur_noyau.adb:24:07: info: initialization of "Resultat" proved
+moniteur_noyau.adb:26:06: info: data dependencies proved
+moniteur_noyau.adb:50:07: info: initialization of "Tampon" proved
+moniteur_noyau.adb:51:07: info: initialization of "Longueur" proved
+moniteur_noyau.adb:52:07: info: initialization of "Valide" proved
+moniteur_noyau.adb:53:07: info: initialization of "Reseau" proved
+moniteur_noyau.adb:54:07: info: initialization of "O" proved
+moniteur_noyau.adb:55:07: info: initialization of "Trouvee" proved
+moniteur_noyau.adb:100:07: info: initialization of "V" proved
+moniteur_noyau.ads:38:27: info: initialization of "M" proved
+moniteur_noyau.ads:40:06: info: data dependencies proved
+moniteur_noyau.ads:56:07: info: initialization of "Resultat" proved
+moniteur_noyau.ads:58:06: info: data dependencies proved
+moniteur_noyau.ads:114:06: info: data dependencies proved
+moniteur_noyau.ads:125:51: info: initialization of "E" proved
+moniteur_noyau.ads:127:06: info: data dependencies proved
+politique.ads:81:06: info: data dependencies proved
+debit.ads:31:27: info: initialization of "L" proved
+debit.ads:33:06: info: data dependencies proved
+debit.ads:39:62: info: initialization of "V" proved
+debit.ads:41:06: info: data dependencies proved
+validator.ads:23:07: info: initialization of "Sanitized" proved
+validator.ads:24:07: info: initialization of "Out_Len" proved
+validator.ads:25:07: info: initialization of "Is_Valid" proved
+validator.ads:27:06: info: data dependencies proved
+validator.ads:28:06: info: flow dependencies proved
+Summary logged in /home/seed/Lab4-5/project/monitor/obj/gnatprove/gnatprove.out

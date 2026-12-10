@@ -1,0 +1,35 @@
+# R6 : pare-feu a etats de seed-router (iptables-restore)
+# @EXT@ et @INT@ sont remplaces par charger.sh. P1 a P7 : network/firewall/politique.md
+# P7 : chaque refus passe par NFLOG (groupe 5) avec sa propriete. La cible LOG
+# n'ecrit rien depuis un conteneur, sauf reglage du noyau de l'hote.
+*filter
+:INPUT ACCEPT [0:0]
+:FORWARD DROP [0:0]
+:OUTPUT ACCEPT [0:0]
+:REFUS_P1 - [0:0]
+:REFUS_P2 - [0:0]
+:REFUS_P3 - [0:0]
+-A REFUS_P1 -j NFLOG --nflog-group 5 --nflog-prefix "REFUS P1 defaut"
+-A REFUS_P1 -j DROP
+-A REFUS_P2 -j NFLOG --nflog-group 5 --nflog-prefix "REFUS P2 source"
+-A REFUS_P2 -j DROP
+-A REFUS_P3 -j NFLOG --nflog-group 5 --nflog-prefix "REFUS P3 invalide"
+-A REFUS_P3 -j DROP
+# P2 : la source appartient au reseau de l'interface d'entree
+-A FORWARD -i @EXT@ ! -s 10.9.0.0/24 -m comment --comment "P2" -j REFUS_P2
+-A FORWARD -i @INT@ ! -s 192.168.60.0/24 -m comment --comment "P2" -j REFUS_P2
+# P3 : etat invalide
+-A FORWARD -m conntrack --ctstate INVALID -m comment --comment "P3" -j REFUS_P3
+# P1 : seul le trafic entre les deux reseaux est couvert (Traverse dans politique.ads)
+-A FORWARD -i @EXT@ ! -d 192.168.60.0/24 -m comment --comment "P1" -j REFUS_P1
+-A FORWARD -i @INT@ ! -d 10.9.0.0/24 -m comment --comment "P1" -j REFUS_P1
+# P4 : retour des sessions ouvertes
+-A FORWARD -m conntrack --ctstate ESTABLISHED,RELATED -m comment --comment "P4" -j ACCEPT
+# P5 : depuis l'externe, seulement TCP/23 vers 192.168.60.5
+-A FORWARD -i @EXT@ -d 192.168.60.5/32 -p tcp --dport 23 -m conntrack --ctstate NEW -m comment --comment "P5" -j ACCEPT
+# P6 : depuis l'interne, seulement TCP/23 et la requete d'echo ICMP
+-A FORWARD -i @INT@ -p tcp --dport 23 -m conntrack --ctstate NEW -m comment --comment "P6" -j ACCEPT
+-A FORWARD -i @INT@ -p icmp --icmp-type echo-request -m conntrack --ctstate NEW -m comment --comment "P6" -j ACCEPT
+# P1 : refus par defaut, journalise
+-A FORWARD -m comment --comment "P1" -j REFUS_P1
+COMMIT

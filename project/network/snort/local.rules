@@ -1,0 +1,4 @@
+# R4 (ebauche) : rafale de SYN vers le serveur telnet du banc.
+# Signature (drapeau SYN seul, adresse, port) avec un seuil de frequence.
+# by_dst : les sources d'une inondation sont souvent usurpees.
+alert tcp any any -> 192.168.60.5 23 (msg:"CEG4799 rafale de SYN vers telnet"; flags:S,CE; detection_filter:track by_dst, count 20, seconds 1; classtype:attempted-dos; sid:1004799; rev:1;)

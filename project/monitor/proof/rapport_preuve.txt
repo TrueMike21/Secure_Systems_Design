@@ -1,0 +1,168 @@
+Phase 1 of 2: generation of Global contracts ...
+Phase 2 of 2: flow analysis and proof ...
+audit.adb:16:31: info: range check proved
+audit.adb:17:37: info: range check proved
+audit.adb:30:34: info: range check proved
+audit.ads:59:45: info: overflow check proved
+audit.ads:61:21: info: initialization of "J" proved
+audit.ads:63:06: info: data dependencies proved
+audit.ads:64:16: info: postcondition proved
+audit.ads:70:06: info: data dependencies proved
+audit.ads:73:08: info: postcondition proved
+audit.ads:77:17: info: precondition proved
+audit.ads:77:29: info: range check proved
+audit.ads:83:26: info: precondition proved
+audit.ads:83:38: info: range check proved
+audit.ads:83:43: info: precondition proved
+audit.ads:83:59: info: range check proved
+audit.ads:88:26: info: precondition proved
+audit.ads:88:43: info: precondition proved
+audit.ads:90:44: info: initialization of "E" proved
+audit.ads:92:06: info: data dependencies proved
+audit.ads:95:08: info: postcondition proved
+audit.ads:96:21: info: precondition proved
+audit.ads:102:20: info: precondition proved
+audit.ads:102:32: info: range check proved
+audit.ads:102:37: info: precondition proved
+audit.ads:102:55: info: overflow check proved
+audit.ads:102:55: info: range check proved
+audit.ads:118:45: info: range check proved
+audit.ads:119:18: info: range check proved
+commandes.adb:8:13: info: precondition proved
+commandes.adb:13:13: info: loop invariant initialization proved
+commandes.adb:13:13: info: loop invariant preservation proved
+commandes.adb:15:29: info: precondition proved
+commandes.adb:28:13: info: precondition proved
+commandes.adb:34:13: info: loop invariant initialization proved
+commandes.adb:34:13: info: loop invariant preservation proved
+commandes.adb:36:29: info: precondition proved
+commandes.ads:20:17: info: postcondition proved
+commandes.ads:27:17: info: postcondition proved
+commandes.ads:41:16: info: range check proved
+commandes.ads:41:45: info: range check proved
+commandes.ads:43:39: info: range check proved
+commandes.ads:43:47: info: overflow check proved
+commandes.ads:43:47: info: index check proved
+commandes.ads:51:21: info: range check proved
+commandes.ads:51:35: info: range check proved
+commandes.ads:51:43: info: overflow check proved
+commandes.ads:51:71: info: range check proved
+commandes.ads:52:41: info: precondition proved
+commandes.ads:54:52: info: initialization of "C" proved
+commandes.ads:56:06: info: data dependencies proved
+commandes.ads:59:08: info: postcondition proved
+commandes.ads:59:38: info: precondition proved
+commandes.ads:59:55: info: range check proved
+commandes.ads:60:51: info: precondition proved
+commandes.ads:65:07: info: initialization of "O" proved
+commandes.ads:66:07: info: initialization of "Trouvee" proved
+commandes.ads:68:06: info: data dependencies proved
+commandes.ads:69:41: info: precondition proved
+commandes.ads:71:08: info: postcondition proved
+commandes.ads:71:25: info: precondition proved
+commandes.ads:72:48: info: precondition proved
+moniteur_noyau.adb:22:07: info: initialization of "C" proved
+moniteur_noyau.adb:23:07: info: initialization of "Regle" proved
+moniteur_noyau.adb:24:07: info: initialization of "Resultat" proved
+moniteur_noyau.adb:26:06: info: data dependencies proved
+moniteur_noyau.adb:29:08: info: postcondition proved
+moniteur_noyau.adb:35:23: info: precondition proved
+moniteur_noyau.adb:35:42: info: range check proved
+moniteur_noyau.adb:37:42: info: range check proved
+moniteur_noyau.adb:38:35: info: precondition proved
+moniteur_noyau.adb:38:55: info: range check proved
+moniteur_noyau.adb:39:36: info: index check proved
+moniteur_noyau.adb:46:30: info: precondition proved
+moniteur_noyau.adb:48:70: info: index check proved
+moniteur_noyau.adb:50:07: info: initialization of "Tampon" proved
+moniteur_noyau.adb:51:07: info: initialization of "Longueur" proved
+moniteur_noyau.adb:52:07: info: initialization of "Valide" proved
+moniteur_noyau.adb:53:07: info: initialization of "Reseau" proved
+moniteur_noyau.adb:54:07: info: initialization of "O" proved
+moniteur_noyau.adb:55:07: info: initialization of "Trouvee" proved
+moniteur_noyau.adb:60:16: info: precondition proved
+moniteur_noyau.adb:74:22: info: range check proved
+moniteur_noyau.adb:74:22: info: assertion proved
+moniteur_noyau.adb:75:07: info: precondition proved
+moniteur_noyau.adb:75:26: info: range check proved
+moniteur_noyau.adb:81:07: info: precondition proved
+moniteur_noyau.adb:81:24: info: range check proved
+moniteur_noyau.adb:81:48: info: range check proved
+moniteur_noyau.adb:82:50: info: range check proved
+moniteur_noyau.adb:84:30: info: index check proved
+moniteur_noyau.adb:100:07: info: initialization of "V" proved
+moniteur_noyau.adb:104:12: info: precondition proved
+moniteur_noyau.adb:109:13: info: precondition proved
+moniteur_noyau.adb:112:07: info: precondition proved
+moniteur_noyau.adb:130:07: info: precondition proved
+moniteur_noyau.ads:17:09: info: default initial condition proved
+moniteur_noyau.ads:36:53: info: index check proved
+moniteur_noyau.ads:38:27: info: initialization of "M" proved
+moniteur_noyau.ads:40:06: info: data dependencies proved
+moniteur_noyau.ads:42:08: info: postcondition proved
+moniteur_noyau.ads:56:07: info: initialization of "Resultat" proved
+moniteur_noyau.ads:58:06: info: data dependencies proved
+moniteur_noyau.ads:61:08: info: postcondition proved
+moniteur_noyau.ads:66:17: info: precondition proved
+moniteur_noyau.ads:67:17: info: precondition proved
+moniteur_noyau.ads:68:17: info: precondition proved
+moniteur_noyau.ads:69:17: info: precondition proved
+moniteur_noyau.ads:84:23: info: precondition proved
+moniteur_noyau.ads:85:23: info: precondition proved
+moniteur_noyau.ads:85:42: info: precondition proved
+moniteur_noyau.ads:85:54: info: range check proved
+moniteur_noyau.ads:87:42: info: precondition proved
+moniteur_noyau.ads:87:54: info: range check proved
+moniteur_noyau.ads:88:35: info: precondition proved
+moniteur_noyau.ads:89:47: info: precondition proved
+moniteur_noyau.ads:89:59: info: range check proved
+moniteur_noyau.ads:90:38: info: precondition proved
+moniteur_noyau.ads:90:50: info: range check proved
+moniteur_noyau.ads:99:30: info: precondition proved
+moniteur_noyau.ads:101:23: info: precondition proved
+moniteur_noyau.ads:102:51: info: precondition proved
+moniteur_noyau.ads:102:63: info: range check proved
+moniteur_noyau.ads:114:06: info: data dependencies proved
+moniteur_noyau.ads:117:08: info: postcondition proved
+moniteur_noyau.ads:125:51: info: initialization of "E" proved
+moniteur_noyau.ads:127:06: info: data dependencies proved
+moniteur_noyau.ads:130:08: info: postcondition proved
+moniteur_noyau.ads:131:21: info: precondition proved
+moniteur_noyau.ads:138:07: info: precondition proved
+moniteur_noyau.ads:138:32: info: range check proved
+politique.ads:36:12: info: precondition proved
+politique.ads:36:37: info: precondition proved
+politique.ads:39:12: info: precondition proved
+politique.ads:39:41: info: precondition proved
+politique.ads:60:32: info: precondition proved
+politique.ads:81:06: info: data dependencies proved
+politique.ads:83:08: info: postcondition proved
+types_communs.ads:20:35: info: range check proved
+debit.ads:31:27: info: initialization of "L" proved
+debit.ads:33:06: info: data dependencies proved
+debit.ads:34:16: info: postcondition proved
+debit.ads:39:62: info: initialization of "V" proved
+debit.ads:41:06: info: data dependencies proved
+debit.ads:44:08: info: postcondition proved
+validator.adb:22:30: info: range check proved
+validator.adb:23:43: info: index check proved
+validator.adb:31:21: info: index check proved
+validator.adb:31:38: info: index check proved
+validator.adb:35:13: info: loop invariant initialization proved
+validator.adb:35:13: info: loop invariant preservation proved
+validator.adb:36:41: info: index check proved
+validator.adb:37:26: info: index check proved
+validator.adb:37:42: info: index check proved
+validator.adb:40:28: info: range check proved
+validator.ads:23:07: info: initialization of "Sanitized" proved
+validator.ads:24:07: info: initialization of "Out_Len" proved
+validator.ads:25:07: info: initialization of "Is_Valid" proved
+validator.ads:27:06: info: data dependencies proved
+validator.ads:28:06: info: flow dependencies proved
+validator.ads:33:08: info: postcondition proved
+validator.ads:36:30: info: range check proved
+validator.ads:38:40: info: index check proved
+validator.ads:39:25: info: index check proved
+validator.ads:39:41: info: index check proved
+validator.ads:44:47: info: index check proved
+Summary logged in /home/seed/Lab4-5/project/monitor/obj/gnatprove/gnatprove.out

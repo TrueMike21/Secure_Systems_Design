@@ -1,0 +1,48 @@
+# Corpus M7 : identifiant | motif attendu | entree
+# Entree : litteral b"...", repetition b"a" * 257 ou somme de ces termes.
+# Ces chaines ne sont jamais executees : elles sont seulement donnees au moniteur.
+X01 | REFUS_ENTREE_INVALIDE | b"read; cat /etc/passwd"
+X02 | REFUS_ENTREE_INVALIDE | b"read | sh"
+X03 | REFUS_ENTREE_INVALIDE | b"read && restart"
+X04 | REFUS_ENTREE_INVALIDE | b"read || restart"
+X05 | REFUS_ENTREE_INVALIDE | b"read $(id)"
+X06 | REFUS_ENTREE_INVALIDE | b"read `id`"
+X07 | REFUS_ENTREE_INVALIDE | b"read > /tmp/x"
+X08 | REFUS_ENTREE_INVALIDE | b"read < /etc/shadow"
+X09 | REFUS_ENTREE_INVALIDE | b"read $HOME"
+X10 | REFUS_ENTREE_INVALIDE | b"read &"
+X11 | REFUS_ENTREE_INVALIDE | b"read\nrestart"
+X12 | REFUS_ENTREE_INVALIDE | b"read\r\nrestart"
+X13 | REFUS_ENTREE_INVALIDE | b"read\trestart"
+X14 | REFUS_ENTREE_INVALIDE | b"%x%x%x%x"
+X15 | REFUS_ENTREE_INVALIDE | b"%n%n%n"
+X16 | REFUS_ENTREE_INVALIDE | b"%s" * 40
+X17 | REFUS_ENTREE_INVALIDE | b"../../etc/passwd"
+X18 | REFUS_ENTREE_INVALIDE | b"read ..\\..\\windows"
+X19 | REFUS_ENTREE_INVALIDE | b"' OR '1'='1"
+X20 | REFUS_ENTREE_INVALIDE | b"read\" -v"
+X21 | REFUS_ENTREE_INVALIDE | b"<script>x</script>"
+X22 | REFUS_ENTREE_INVALIDE | b"read\x00 -v"
+X23 | REFUS_ENTREE_INVALIDE | b"\x00"
+X24 | REFUS_ENTREE_INVALIDE | b"\x90" * 64
+X25 | REFUS_ENTREE_INVALIDE | b"\xff\xfe\xfd"
+X26 | REFUS_ENTREE_INVALIDE | b"r\xc3\xa9ad"
+X27 | REFUS_ENTREE_INVALIDE | b"read\x7f"
+X28 | REFUS_ENTREE_INVALIDE | b"read\x1b[2J"
+X29 | REFUS_ENTREE_INVALIDE | b""
+X30 | REFUS_ENTREE_INVALIDE | b"a" * 257
+X31 | REFUS_ENTREE_INVALIDE | b"a" * 1024
+X32 | REFUS_ENTREE_INVALIDE | b"read" + b" " * 253
+X33 | REFUS_ENTREE_INVALIDE | b"read*"
+X34 | REFUS_ENTREE_INVALIDE | b"read ~"
+X35 | REFUS_COMMANDE | b"a" * 256
+X36 | REFUS_COMMANDE | b" read"
+X37 | REFUS_COMMANDE | b"READ"
+X38 | REFUS_COMMANDE | b"readx"
+X39 | REFUS_COMMANDE | b"rm -rf"
+X40 | REFUS_COMMANDE | b" " * 256
+X41 | REFUS_OPTION | b"read  -v"
+X42 | REFUS_OPTION | b"read -v -v"
+X43 | REFUS_OPTION | b"read -f"
+X44 | REFUS_OPTION | b"restart --force"
+X45 | REFUS_OPTION | b"read ..-x"
